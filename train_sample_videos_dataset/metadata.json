@@ -1,0 +1,52 @@
+{
+    "bejhvclboh.mp4": {
+        "label": "REAL",
+        "split": "train",
+        "original": null
+    },
+    "bpapbctoao.mp4": {
+        "label": "REAL",
+        "split": "train",
+        "original": null
+    },
+    "bwhlgysghg.mp4": {
+        "label": "REAL",
+        "split": "train",
+        "original": null
+    },
+    "dbnygxtwek.mp4": {
+        "label": "REAL",
+        "split": "train",
+        "original": null
+    },
+    "djxdyjopjd.mp4": {
+        "label": "REAL",
+        "split": "train",
+        "original": null
+    },
+    "aevrfsexku.mp4": {
+        "label": "FAKE",
+        "split": "train",
+        "original": "gxembgiarp.mp4"
+    },
+    "bqhtpqmmqp.mp4": {
+        "label": "FAKE",
+        "split": "train",
+        "original": "meawmsgiti.mp4"
+    },
+    "ceymbecxnj.mp4": {
+        "label": "FAKE",
+        "split": "train",
+        "original": "gjypopglvi.mp4"
+    },
+    "cqfugiqupm.mp4": {
+        "label": "FAKE",
+        "split": "train",
+        "original": "fpvduejzcw.mp4"
+    },
+    "dptbnjnkdg.mp4": {
+        "label": "FAKE",
+        "split": "train",
+        "original": "kkzsnmrkqk.mp4"
+    }
+}
